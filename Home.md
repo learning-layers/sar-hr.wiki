@@ -1,1 +1,1 @@
-Welcome to the sar-hr wiki!
+See the sidebar for the page listing.
