@@ -1,4 +1,7 @@
-> There’s a development server for tinkering that lives on [Heroku](https://heroku.com) at <https://legroup-heureka.herokuapp.com>.
+> **There are development servers for tinkering that live on [Heroku](https://heroku.com).**  
+>  
+> Web app: <https://legroup-sar.herokuapp.com>  
+> API: <https://legroup-heureka.herokuapp.com>
 
 ### Requirements ###
 
