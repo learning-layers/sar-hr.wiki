@@ -1,24 +1,24 @@
 API
 ---
 
-### Requirements ###
+#### Requirements ####
 
 - Ruby environment
 - PostgreSQL 9.0 or newer
 
 See the `.ruby-version` file for the currently supported version of Ruby.
 
-### Server ###
+#### Server ####
 
 See `Procfile` for info on how to serve the app.
 
 Note that static files should be served separately by nginx or something similar.
 
-### Workers ###
+#### Workers ####
 
 None at the moment.
 
-### Scheduled jobs ###
+#### Scheduled jobs ####
 
 The following tasks should be run using Cron or something similar:
 
@@ -31,7 +31,7 @@ PeerJS server
 
 Code is at https://github.com/peers/peerjs-server.
 
-### Requirements ###
+#### Requirements ####
 
 - Node.js environment
 - Host that lets WebSocket connections through
