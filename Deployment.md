@@ -1,7 +1,5 @@
-> **There are development servers for tinkering that live on [Heroku](https://heroku.com).**  
->  
-> Web app: <https://legroup-sar.herokuapp.com>  
-> API: <https://legroup-heureka.herokuapp.com>
+API
+---
 
 ### Requirements ###
 
@@ -27,3 +25,13 @@ The following tasks should be run using Cron or something similar:
 - `rake sessions:purge`
 
   Run at least once an hour to purge any expired sessions from the database and mark users without sessions offline.
+
+PeerJS server
+-------------
+
+Code is at https://github.com/peers/peerjs-server.
+
+### Requirements ###
+
+- Node.js environment
+- Host that lets WebSocket connections through
