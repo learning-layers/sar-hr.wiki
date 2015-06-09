@@ -1,3 +1,23 @@
+Where is it?
+------------
+
+The prototype is served from these endpoints:
+
+Server            | URL
+----------------- | -------------------------------------
+Web app           | https://legroup-sar.herokuapp.com
+API               | https://legroup-heureka.herokuapp.com
+Connection broker | https://legroup-p2p.herokuapp.com
+
+How do I use it?
+----------------
+
+- You’ll need the latest Chrome on your computer or on Android.
+- Works on HTTPS only.
+- Doesn’t work behind or across strict firewalls.
+
+Android’s WebRTC support is finicky. When connected, you need to switch camera views to get them both to stream by tapping the thumbnail at the top of the screen twice. No idea why this doesn’t work properly.
+
 Front-end
 ---------
 
