@@ -28,6 +28,14 @@ Uses a couple of libraries to provide core functionality:
 - [PeerJS](http://peerjs.com/) for WebRTC
 - [Paper.js](http://paperjs.org/) for drawing
 
+After the user has logged in to the app, it fetches user information from the API. It then asks for a peer ID from the broker server and tells the API to update the user’s profile with that ID.
+
+When a call is initiated, the app looks up the recipient’s peer ID from the API and establishes a peer-to-peer connection using the broker server.
+
+It then uses the MediaStream API to [get the user’s video and audio streams](http://www.html5rocks.com/en/tutorials/getusermedia/intro/) and [sends them over the WebRTC connection](http://www.html5rocks.com/en/tutorials/webrtc/basics/).
+
+Drawings are sent over a WebRTC data channel as simple JSON messages with relative X and Y coordinates.
+
 Back-end
 --------
 
