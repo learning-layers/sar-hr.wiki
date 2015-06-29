@@ -5,9 +5,9 @@ The prototype is served from these endpoints:
 
 Server            | URL
 ----------------- | -------------------------------------
-Web app           | https://legroup-sar.herokuapp.com
-API               | https://legroup-heureka.herokuapp.com
-Connection broker | https://legroup-p2p.herokuapp.com
+Web app           | https://sar-frontend.herokuapp.com
+API               | https://sar-backend.herokuapp.com
+Connection broker | https://sar-broker.herokuapp.com
 
 How do I use it?
 ----------------
