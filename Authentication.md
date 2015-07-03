@@ -29,9 +29,7 @@ You’ll get back a new session with a token:
   "session": {
     "token": "abcdefg1234567",
     "expires_on": "2015-07-03T13:13:43Z",
-    "user": {
-      // Representation of the associated user.
-    }
+    "user": { ... }
   }
 }
 ```
@@ -58,5 +56,5 @@ If the session expires, the user needs to log in again.
 Future development
 ------------------
 
-- Use HTTP Basic for token authentication instead of non-standard headers.
+- Use HTTP Basic authentication for token authentication instead of non-standard headers.
 - Let the user see and invalidate their sessions.
