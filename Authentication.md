@@ -20,8 +20,6 @@ POST /sessions
 }
 ```
 
-The email address is included as a safety measure to prevent timing attacks.
-
 You’ll get back a new session with a token:
 
 ```json
@@ -52,6 +50,16 @@ Sessions have an expiration timestamp set in the near future.
 You don’t need to create new sessions: SAR keeps the session alive if the token is used before the session is due to expire.
 
 If the session expires, the user needs to log in again.
+
+#### Timing attacks ####
+
+During authentication the email address is included as a safety measure to prevent timing attacks.
+
+Databases don’t usually perform constant-time string comparison. If a session is searched for based on the token column, the tokens would be susceptible to timing attacks.
+
+This is why the user is figured out first by their email, after which the associated session is searched for by the user ID. The token strings are then compared using a constant-time comparison algorithm.
+
+This way email addresses might be susceptible to timing attacks, but at least the session details are not in danger.
 
 Future development
 ------------------
